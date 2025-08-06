@@ -1,0 +1,7 @@
+# Ignore Task 2 directory
+Task 2/
+
+# Optional: ignore Excel and model files
+
+*.pkl
+outputs/
